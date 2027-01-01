@@ -1,0 +1,4 @@
+﻿Invoice ID,Invoice #,Invoice Date,Due Date,Vendor,Supplier Tax ID,Category,Currency,Subtotal,Tax %,Tax Amount,Total,Status,Notes,Source,Drive Link,Updated At,Vendor Email
+sample-de-001,DE-2026-3001,2026-12-03,2026-12-17,Example Coworking GmbH,DE000000001,Rent & Studio,EUR,650.00,19,123.50,773.50,Approved,Beleg-Vorerfassung sample: 19% MwSt (not GoBD bookkeeping),email,,2026-12-30 10:00:00,buchhaltung@cowork.example
+sample-de-002,DE-2026-3002,2026-12-11,2026-12-11,Example Fachbuch Verlag GmbH,DE000000002,Supplies,EUR,100.00,7,7.00,107.00,In Review,Beleg-Vorerfassung sample: 7% reduced MwSt,upload,,2026-12-30 10:05:00,shop@fachbuch.example
+sample-de-003,DE-2026-3003,2026-12-19,2027-01-02,Example Kleinunternehmer Studio,12/345/67890,Professional Services,EUR,240.00,0,0.00,240.00,Approved,Beleg-Vorerfassung sample: Kleinunternehmer §19 UStG (0% MwSt),telegram,,2026-12-30 10:10:00,hallo@studio.example

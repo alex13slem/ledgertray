@@ -1,0 +1,26 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "LedgerTray",
+    "url": "https://ledgertray.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:ledgertray.com:mcp:ledgertray",
+      "displayName": "LedgerTray MCP Server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://ledgertray.com/.well-known/mcp/server-card.json",
+      "description": "Receipt & invoice ledger stored in your own Google Drive and Sheets with multi-currency VAT summaries and approval workflows.",
+      "representativeQueries": [
+        "List all receipts still in review for this quarter",
+        "Summarize my expenses and VAT by currency and category",
+        "Approve an invoice and move its scan in Google Drive"
+      ],
+      "capabilities": [
+        "invoice-list",
+        "invoice-summary",
+        "invoice-decide"
+      ]
+    }
+  ]
+}

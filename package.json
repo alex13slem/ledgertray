@@ -1,0 +1,17 @@
+{
+  "name": "ledgertray-monorepo",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.15.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @ledgertray/web dev",
+    "dev:api": "pnpm --filter @ledgertray/api dev:local",
+    "build": "pnpm --filter @ledgertray/emails build && pnpm --filter @ledgertray/api build && pnpm --filter @ledgertray/web build",
+    "build:emails": "pnpm --filter @ledgertray/emails build",
+    "typecheck": "pnpm --filter @ledgertray/shared typecheck && pnpm --filter @ledgertray/emails build && pnpm --filter @ledgertray/emails typecheck && pnpm --filter @ledgertray/ui typecheck && pnpm --filter @ledgertray/api check && pnpm --filter @ledgertray/web typecheck"
+  }
+}

@@ -1,0 +1,4 @@
+﻿Invoice ID,Invoice #,Invoice Date,Due Date,Vendor,Supplier Tax ID,Category,Currency,Subtotal,Tax %,Tax Amount,Total,Status,Notes,Source,Drive Link,Updated At,Vendor Email
+sample-om-001,OM-2026-5001,2026-12-09,2026-12-23,Example Muscat Packaging LLC,OM1100000001,Supplies,OMR,40.000,5,2.000,42.000,Approved,"Sample 5% Oman VAT (format columns I, K, L as #,##0.000)",upload,,2026-12-30 10:00:00,sales@muscatpack.example
+sample-om-002,OM-2026-5002,2026-12-16,2026-12-16,Example Oman Studio Supplies,OM1100000002,Supplies,OMR,12.000,5,0.600,12.600,In Review,Sample 3-decimal OMR receipt (0.600 VAT),telegram,,2026-12-30 10:05:00,orders@omansupply.example
+sample-om-003,OM-2026-5003,2026-12-22,2026-12-22,Example Bank Service Fee,OM1100000003,Bank & Insurance,OMR,25.500,0,0.000,25.500,Approved,Sample 0% VAT / exempt bank fee in OMR,email,,2026-12-30 10:10:00,notices@bank.example

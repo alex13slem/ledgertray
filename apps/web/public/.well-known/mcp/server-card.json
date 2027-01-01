@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ledgertray/ledgertray",
+  "title": "LedgerTray",
+  "description": "Receipt & invoice ledger in your own Google Drive and Sheets with VAT summaries.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ledgertray.com",
+  "repository": {
+    "url": "https://github.com/alex13slem/ledgertray-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://ledgertray.com/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.ledgertray.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token created in LedgerTray (Connections -> Automations)",
+          "value": "Bearer {api_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_token": {
+              "description": "Personal LedgerTray MCP Bearer token (lt_mcp_...)",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

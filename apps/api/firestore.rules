@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /workspacePulse/{workspaceId} {
+      allow get: if request.auth != null && workspaceId == request.auth.uid;
+      allow write: if false;
+    }
+  }
+}

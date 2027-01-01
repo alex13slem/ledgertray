@@ -1,0 +1,4 @@
+﻿Invoice ID,Invoice #,Invoice Date,Due Date,Vendor,Supplier Tax ID,Category,Currency,Subtotal,Tax %,Tax Amount,Total,Status,Notes,Source,Drive Link,Updated At,Vendor Email
+sample-us-001,US-2026-1001,2026-12-05,2026-12-19,Example Cloud Hosting Inc,12-3456789,Software & Cloud,USD,49.00,0,0.00,49.00,Approved,Sample B2B SaaS receipt (0% Sales Tax default preset),email,,2026-12-30 10:00:00,billing@cloud.example
+sample-us-002,US-2026-1002,2026-12-12,2026-12-12,Example Office Supply Co,98-7654321,Supplies,USD,100.00,8.25,8.25,108.25,In Review,Sample with 8.25% sales tax (replace with your state rate),upload,,2026-12-30 10:05:00,receipts@office.example
+sample-us-003,US-2026-1003,2026-12-18,2027-01-02,Example Design LLC,45-0001234,Professional Services,USD,350.00,0,0.00,350.00,Approved,Sample contractor invoice (replace with your own receipt),telegram,,2026-12-30 10:10:00,ar@design.example

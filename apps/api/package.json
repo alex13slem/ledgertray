@@ -1,0 +1,29 @@
+{
+  "name": "@ledgertray/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.cjs",
+  "scripts": {
+    "dev": "corge dev",
+    "dev:local": "node scripts/run-local-dev.mjs",
+    "build": "corge build",
+    "build:server": "node scripts/build-server.mjs",
+    "check": "corge check",
+    "test": "node scripts/run-unit-tests.mjs",
+    "test:unit": "node scripts/run-unit-tests.mjs"
+  },
+  "dependencies": {
+    "@corgelabs/corge": "^5.3.0",
+    "@ledgertray/emails": "workspace:*",
+    "@ledgertray/shared": "workspace:*",
+    "cookie": "^2.0.2",
+    "grammy": "^1.48.1",
+    "ipaddr.js": "^2.5.0",
+    "lru-cache": "^11.6.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,4 @@
+﻿Invoice ID,Invoice #,Invoice Date,Due Date,Vendor,Supplier Tax ID,Category,Currency,Subtotal,Tax %,Tax Amount,Total,Status,Notes,Source,Drive Link,Updated At,Vendor Email
+sample-il-001,IL-2026-2001,2026-12-08,2026-12-22,Example Tel Aviv Supply Ltd,510000001,Supplies,ILS,500.00,18,90.00,590.00,Approved,Sample 18% VAT invoice (Osek Murshe / Ltd),telegram,,2026-12-30 10:00:00,billing@tasupply.example
+sample-il-002,IL-2026-2002,2026-12-15,2026-12-30,Example Fiber Telecom Ltd,510000002,Utilities,ILS,200.00,18,36.00,236.00,In Review,Sample 18% VAT utility bill,email,,2026-12-30 10:05:00,invoices@fiber.example
+sample-il-003,IL-2026-2003,2026-12-20,2026-12-20,Example Independent Consultant,300000003,Professional Services,ILS,350.00,0,0.00,350.00,Approved,Sample Osek Patur / VAT-exempt receipt (0% VAT),upload,,2026-12-30 10:10:00,hello@consultant.example

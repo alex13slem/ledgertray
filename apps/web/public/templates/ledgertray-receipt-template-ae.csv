@@ -1,0 +1,4 @@
+﻿Invoice ID,Invoice #,Invoice Date,Due Date,Vendor,Supplier Tax ID,Category,Currency,Subtotal,Tax %,Tax Amount,Total,Status,Notes,Source,Drive Link,Updated At,Vendor Email
+sample-ae-001,AE-2026-4001,2026-12-06,2026-12-20,Example Gulf Creative LLC,100000000000003,Professional Services,AED,1000.00,5,50.00,1050.00,Approved,Sample 5% UAE VAT tax invoice (15-digit TRN),email,,2026-12-30 10:00:00,finance@gulf.example
+sample-ae-002,AE-2026-4002,2026-12-14,2026-12-14,Example Dubai Transport Co,100000000000004,Travel & Transport,AED,120.00,5,6.00,126.00,In Review,Sample 5% VAT receipt,whatsapp,,2026-12-30 10:05:00,receipts@transport.example
+sample-ae-003,AE-2026-4003,2026-12-21,2026-12-21,Example Export Cloud Services,100000000000005,Software & Cloud,AED,200.00,0,0.00,200.00,Approved,Sample 0% VAT / outside-scope invoice,upload,,2026-12-30 10:10:00,billing@exportcloud.example

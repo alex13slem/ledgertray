@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@plugin "@iconify/tailwind4";
+@import "@ledgertray/ui/styles.css";
+@source "../../../../packages/ui/src";
