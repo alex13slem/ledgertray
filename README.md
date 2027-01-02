@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://ledgertray.com">
+    <img src="./docs/assets/banner.png" alt="LedgerTray — Your receipts, your Drive, your AI key. Zero lock-in receipt ledger for freelancers and small teams." width="100%" />
+  </a>
+</p>
+
 # LedgerTray
 
 Open-source, strict **Bring Your Own Key (BYOK)** receipt & invoice ledger built on your own **Google Drive** and **Google Sheets**.
